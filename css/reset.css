@@ -14,3 +14,7 @@ ul,
 ul li {
   list-style: none;
 }
+
+a {
+  color: inherit;
+}

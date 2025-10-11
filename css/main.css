@@ -5,15 +5,16 @@
 @import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
 
 :root {
-  --background-primary-color: #ffffff;
-  --background-secondary-color: #ebebeb;
+  --background-primary-color: #ebebeb;
+  --background-secondary-color: #ffffff;
   --header-border-color: #dddddd;
 }
 
 .container {
+  width: 100%;
   max-width: 1110px;
   margin: 0 auto;
-  padding: 0px 40px;
+  padding: 0 15px;
 }
 
 body {
@@ -55,47 +56,27 @@ body {
 .logo {
   display: flex;
   align-items: center;
-  column-gap: 5px;
-  font-family: "Ubuntu", sans-serif;
-  font-weight: 300;
 }
 
-.logo::after,
-.logo::before {
-  content: "";
-  width: 17px;
-  height: 17px;
-  box-sizing: border-box;
-  border: 0.08em solid;
-  border-radius: 10px;
-}
-
-.logo-title {
-  display: flex;
-  align-items: center;
-  column-gap: 5px;
-}
-
-.logo-title::after {
-  content: "";
-  width: 32px;
-  height: 17px;
-  box-sizing: border-box;
-  border: 0.08em solid;
-  border-radius: 10px;
+sup {
+  line-height: 0;
+  font-size: 0.6em;
+  font-weight: 600;
 }
 
 /* HEADER */
 
 .header {
-  height: 80px;
   border-bottom: 1px solid var(--header-border-color);
+  background-color: var(--background-secondary-color);
 }
 
 .header-inner {
   height: 100%;
   display: flex;
   align-items: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
 }
 
 .header-nav {
@@ -107,6 +88,7 @@ body {
 
 .header-logo {
   color: #333333;
+  margin-right: auto;
 }
 
 .nav-list {
@@ -138,6 +120,7 @@ body {
 .nav-icons {
   display: flex;
   column-gap: 30px;
+  margin-left: 30px;
 }
 
 .nav-icons * {
@@ -149,13 +132,13 @@ body {
 /* HERO SECTION */
 
 .hero {
-  height: 620px;
+  background-color: var(--background-secondary-color);
 }
 
 .hero-inner {
   display: flex;
   justify-content: space-between;
-  height: 100%;
+  padding-top: 60px;
 }
 
 .hero-description {
@@ -169,6 +152,7 @@ body {
 .hero-title {
   font-size: 60px;
   font-weight: 400;
+  line-height: 100%;
   color: #4c5866;
 }
 
@@ -178,26 +162,26 @@ body {
   line-height: 150%;
 }
 
-.hero-img-wrap {
-  display: flex;
-  align-items: end;
+.hero-img-wrap * {
+  display: block;
 }
 
 /* PAPER SECTION */
 
 .paper {
-  background-color: var(--background-secondary-color);
 }
 
 .paper-inner {
   display: flex;
   flex-direction: column;
   row-gap: 90px;
-  padding: 90px 0px; /* instead of height */
+  margin-top: 90px;
+  margin-bottom: 90px;
 }
 
 .paper-cards {
   display: flex;
+  justify-content: space-between;
   column-gap: 30px;
 }
 
@@ -251,6 +235,7 @@ body {
 
 .products {
   height: 645px;
+  background-color: var(--background-secondary-color);
 }
 
 .products-inner {
@@ -261,10 +246,13 @@ body {
 
 .product-cards {
   display: flex;
+  justify-content: space-between;
+  width: 100%;
   column-gap: 30px;
 }
 
 .product-card {
+  width: min-content;
 }
 
 .product-card-img {
@@ -301,6 +289,7 @@ body {
   padding: 4px 4px;
   align-items: center;
   column-gap: 5px;
+  font-size: 20px;
   color: #7875fe;
 }
 
@@ -333,13 +322,14 @@ body {
 /* COMPANIES */
 
 .companies {
-  background-color: var(--background-secondary-color);
 }
 
 .companies-inner {
   display: flex;
   column-gap: 30px;
-  padding: 90px 0px; /* instead of height */
+  margin-top: 90px;
+  margin-bottom: 90px;
+  justify-content: space-between;
 }
 
 .company {
@@ -348,6 +338,7 @@ body {
 /* SKETCHBOOK */
 
 .sketchbook {
+  background-color: var(--background-secondary-color);
   height: 500px;
 }
 
@@ -368,7 +359,7 @@ body {
 .sketchbook-title {
   font-size: 40px;
   font-weight: 400;
-  color: #4c5866;
+  color: #666666;
 }
 
 .sketchbook-text {
@@ -410,6 +401,8 @@ body {
 .footer-nav-list {
   display: flex;
   column-gap: 30px;
+  color: #ffffff;
+  align-items: center;
 }
 
 .footer-nav-link {
@@ -417,7 +410,6 @@ body {
   align-items: center;
   margin: -3px -3px;
   padding: 3px 3px;
-  color: #ffffff;
 }
 
 .footer-nav-link * {
