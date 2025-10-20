@@ -1,6 +1,5 @@
-@media (max-width: 768px) {
+@media (max-width: 1440px) {
   .container {
-    width: 100%;
     max-width: 690px;
     margin: 0 auto;
     padding: 0 15px;
@@ -15,9 +14,9 @@
   }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 768px) {
   .container {
-    max-width: 510px;
+    max-width: 576px;
   }
 }
 
