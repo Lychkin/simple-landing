@@ -1,3 +1,6 @@
+# Описание проекта
 Простой лендинг, сверстанный по макету Figma.
-Ссылка: https://www.figma.com/design/sJwabNIQ83JF9XIGfYCOl4.
+
 Включает адаптивные версии для десктопа, планшета и мобильных устройств.
+
+Ссылка: https://www.figma.com/design/sJwabNIQ83JF9XIGfYCOl4.

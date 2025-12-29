@@ -29,3 +29,7 @@ p {
   font-size: inherit;
   font-weight: inherit;
 }
+
+button{
+  font-family: inherit;
+}
